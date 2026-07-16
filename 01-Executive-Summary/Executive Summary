@@ -1,0 +1,10 @@
+Executive Summary
+Unmanned aircraft systems (UAS) present a rapidly evolving threat to Department of Energy (DOE) facilities, including National Nuclear Security Administration (NNSA) sites, laboratories, and critical infrastructure. Commercial off the shelf (COTS) drones can be modified for reconnaissance, payload delivery, signal interference, or disruption of operations. Meanwhile, adversaries may exploit gaps in detection, airspace governance, cyber hardening, or protective force posture.
+DOE currently maintains a UAS program for authorized operational uses and has begun formalizing counter UAS (C UAS) approaches. However, oversight reports indicate that UAS threats have historically been treated primarily as ISR hazards and not as potential attack vehicles, and that Protective Force (PF) training scenarios have not consistently represented modern UAS capabilities.
+This white paper provides a comprehensive assessment of DOE'S current capabilities, legal constraints, and threat environment. It recommends a phased, legally compliant C UAS modernization strategy that prioritizes layered detection, sensor fusion, interagency coordination, cyber resilience, and scalable mitigation options.
+Top Five Recommendations:
+1.	Deploy layered detection and sensor-fusion systems at priority DOE/NNSA sites.
+2.	Strengthen cyber hardening across all UAS-relevant systems and supply chains.
+3.	Formalize FAA/DOJ/DHS coordination processes and develop a DOE-wide legal playbook.
+4.	Enhance PF training, scenarios, and standard operating procedures for UAS incidents.
+5.	Launch a 12 month C UAS pilot program at selected high-risk facilities.
